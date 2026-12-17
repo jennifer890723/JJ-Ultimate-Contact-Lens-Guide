@@ -1,1 +1,25 @@
-# JJ-Ultimate-Contact-Lens-Guide
+# JJ's Ultimate Contact Lens Guide
+
+隱眼百寶書 — 台灣市面定軸月牙隱形眼鏡圖鑑，16 個品牌共 113 款一次看完。
+
+🌐 網站：https://jennifer890723.github.io/JJ-Ultimate-Contact-Lens-Guide/
+
+## 功能
+
+- 每款附實戴眼球特寫圖（KIRA KIRA 三款官方尚無實戴圖，以鏡片花紋特寫呈現，卡片有註明）
+- 規格齊全：著色直徑、鏡片直徑、基弧 BC、含水量、度數範圍、價格與通路，附購買連結
+- 搜尋品牌／系列／色號；依品牌、日拋／月拋、著色直徑、含水量、顏色、只看定軸篩選
+- 排序：推薦、價格、著色直徑、含水量
+- ♥ 收藏（存在瀏覽器 localStorage）
+- 兩款並排比較
+- 定軸原理說明與醫療器材警語
+
+規格與價格查證於 2026-12-17，促銷價以通路為準；查不到的標「未公開」。
+Hapa Kristin 為台灣官網價。圖片取自品牌官網與通路商品頁的實戴特寫，
+少數款官方沒有特寫圖，卡片有註明裁切來源。本圖鑑未收錄海昌（配戴過敏）。
+
+## 結構
+
+- `index.html` — 單檔網站（資料、程式與 113 張眼球特寫圖都內嵌在裡面，無外部相依，約 2MB）
+
+以 GitHub Pages 發布：Settings → Pages → Deploy from a branch → `main` / `(root)`。
